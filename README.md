@@ -1,37 +1,39 @@
-# Awesome Obsidian Plugins
+# 🔌 Awesome Obsidian Plugins
+
+![License: CC0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg) ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg) ![Plugins](https://img.shields.io/badge/plugins-100-blue.svg)
 
 The top 100 [Obsidian](https://obsidian.md) community plugins by cumulative installs — with a **maintenance status computed from each plugin's actual last release date**, not a hand-picked guess.
 
 Most "awesome list" plugins are curated once and go stale silently. This one is different: it's **generated directly from Obsidian's own official registry** ([`obsidianmd/obsidian-releases`](https://github.com/obsidianmd/obsidian-releases) — `community-plugins.json` for the catalogue, `community-plugin-stats.json` for install counts and release dates), and a plugin is only marked `✅ Maintained` if it has shipped a release in the last 12 months. Everything else is marked `⚠️ Stale` — still installable, still popular, but not actively developed. That's a real, useful signal a plain list can't give you.
 
-**Snapshot generated:** 2026-08-25 · **Registry size:** 6,943 plugins · **Shown here:** top 100 by cumulative downloads · **Stale:** 30 of 100
+> 📸 **Snapshot generated:** `2026-08-25` &nbsp;·&nbsp; 📊 **Registry size:** `6,943` plugins &nbsp;·&nbsp; 🏆 **Shown here:** top 100 by cumulative downloads &nbsp;·&nbsp; ⚠️ **Stale:** `30 of 100`
 
-## How to read this
+## ℹ️ How to read this
 
-- **Downloads** = cumulative installs from the official registry, not a popularity contest — it rewards age as well as usefulness, so a young/niche plugin doing its job well may rank below an old generalist one. Use it as a starting filter, not a verdict.
-- **Status** = maintenance signal only, not a quality judgment. A stale plugin can still work perfectly for your use case (some, like Calendar or Dataview, are stale precisely because they're feature-complete for most people) — but you should know before you build a workflow around it.
-- **Categories** are assigned automatically by keyword rules on each plugin's name/description, same as any auto-tagging — treat them as a starting point.
-- Want the full top 500, filterable and searchable in-browser? See the [Obsidian Plugin Finder](https://vaultpicks.net/tools/obsidian-plugin-finder/) — same data pipeline, more plugins, live filtering.
+- 📈 **Downloads** = cumulative installs from the official registry, not a popularity contest — it rewards age as well as usefulness, so a young/niche plugin doing its job well may rank below an old generalist one. Use it as a starting filter, not a verdict.
+- 🚦 **Status** = maintenance signal only, not a quality judgment. A stale plugin can still work perfectly for your use case (some, like Calendar or Dataview, are stale precisely because they're feature-complete for most people) — but you should know before you build a workflow around it.
+- 🏷️ **Categories** are assigned automatically by keyword rules on each plugin's name/description, same as any auto-tagging — treat them as a starting point.
+- 🔎 Want the full top 500, filterable and searchable in-browser? See the [Obsidian Plugin Finder](https://vaultpicks.net/tools/obsidian-plugin-finder/) — same data pipeline, more plugins, live filtering.
 
-## Categories
+## 📚 Categories
 
-- [Search & navigation](#search--navigation)
-- [Other](#other)
-- [Media & attachments](#media--attachments)
-- [Editing](#editing)
-- [Appearance](#appearance)
-- [Drawing & diagrams](#drawing--diagrams)
-- [Tasks & project management](#tasks--project-management)
-- [AI](#ai)
-- [Data & queries](#data--queries)
-- [Sync & backup](#sync--backup)
-- [Calendar & daily notes](#calendar--daily-notes)
-- [Linking](#linking)
-- [Templates](#templates)
-- [Import & export](#import--export)
-- [Spaced repetition](#spaced-repetition)
+- 🔍 [Search & navigation](#-search--navigation)
+- 🧩 [Other](#-other)
+- 🖼️ [Media & attachments](#️-media--attachments)
+- ✏️ [Editing](#️-editing)
+- 🎨 [Appearance](#-appearance)
+- ✍️ [Drawing & diagrams](#️-drawing--diagrams)
+- ✅ [Tasks & project management](#-tasks--project-management)
+- 🤖 [AI](#-ai)
+- 🗃️ [Data & queries](#️-data--queries)
+- 🔄 [Sync & backup](#-sync--backup)
+- 📅 [Calendar & daily notes](#-calendar--daily-notes)
+- 🔗 [Linking](#-linking)
+- 📝 [Templates](#-templates)
+- 📤 [Import & export](#-import--export)
+- 🧠 [Spaced repetition](#-spaced-repetition)
 
-### Search & navigation
+### 🔍 Search & navigation
 
 | Plugin | Description | Downloads | Last release | Status |
 |---|---|---|---|---|
@@ -52,7 +54,7 @@ Most "awesome list" plugins are curated once and go stale silently. This one is 
 | [TagFolder](https://github.com/vrtmrz/obsidian-tagfolder) | Show tags as folder. | 250k | 2026-08 | ✅ Maintained |
 | [Book Search](https://github.com/anpigon/obsidian-book-search-plugin) | Create book notes and insert book metadata from providers including Google Books and Naver. | 228k | 2024-10 | ⚠️ Stale |
 
-### Other
+### 🧩 Other
 
 | Plugin | Description | Downloads | Last release | Status |
 |---|---|---|---|---|
@@ -71,7 +73,7 @@ Most "awesome list" plugins are curated once and go stale silently. This one is 
 | [Dice Roller](https://github.com/obsidian-ttrpg-community/dice-roller) | Add a little randomness to your notes! | 279k | 2025-03 | ⚠️ Stale |
 | [Custom Frames](https://github.com/ellpeck/ObsidianCustomFrames) | Turn web apps into panes using iframes with custom styling. Also comes with presets for Google Keep, Todoist and more. | 262k | 2026-08 | ✅ Maintained |
 
-### Media & attachments
+### 🖼️ Media & attachments
 
 | Plugin | Description | Downloads | Last release | Status |
 |---|---|---|---|---|
@@ -88,7 +90,7 @@ Most "awesome list" plugins are curated once and go stale silently. This one is 
 | [Better Export PDF](https://github.com/l1xnan/obsidian-better-export-pdf) | Export your notes to PDF, supports export preview, add bookmarks outline and header/footer. | 319k | 2026-07 | ✅ Maintained |
 | [Pretty Properties](https://github.com/anareaty/pretty-properties) | Makes note properties look more fun: adds side image, banners, list property colors and allows to hide specific properties. | 272k | 2026-05 | ✅ Maintained |
 
-### Editing
+### ✏️ Editing
 
 | Plugin | Description | Downloads | Last release | Status |
 |---|---|---|---|---|
@@ -104,7 +106,7 @@ Most "awesome list" plugins are curated once and go stale silently. This one is 
 | [cMenu](https://github.com/chetachiezikeuzor/cMenu-Plugin) | Add a minimal text formatting toolbar for a smoother writing/editing experience. | 237k | 2021-09 | ⚠️ Stale |
 | [Text Format](https://github.com/benature/obsidian-text-format) | Format selected text upper/lower/capitalize. | 226k | 2024-06 | ⚠️ Stale |
 
-### Appearance
+### 🎨 Appearance
 
 | Plugin | Description | Downloads | Last release | Status |
 |---|---|---|---|---|
@@ -118,7 +120,7 @@ Most "awesome list" plugins are curated once and go stale silently. This one is 
 | [Colored Text](https://github.com/erincayaz/obsidian-colored-text) | Color the selected texts. | 273k | 2025-10 | ✅ Maintained |
 | [Code Styler](https://github.com/mayurankv/Obsidian-Code-Styler) | Style codeblocks and inline code in reading view and editing view. | 230k | 2024-02 | ⚠️ Stale |
 
-### Drawing & diagrams
+### ✍️ Drawing & diagrams
 
 | Plugin | Description | Downloads | Last release | Status |
 |---|---|---|---|---|
@@ -131,7 +133,7 @@ Most "awesome list" plugins are curated once and go stale silently. This one is 
 | [Charts](https://github.com/phibr0/obsidian-charts) | Easily create interactive charts in your notes. | 319k | 2024-01 | ⚠️ Stale |
 | [Enhancing Mindmap](https://github.com/markmindckm/obsidian-enhancing-mindmap) | Edit mindmaps with Markdown. | 235k | 2023-08 | ⚠️ Stale |
 
-### Tasks & project management
+### ✅ Tasks & project management
 
 | Plugin | Description | Downloads | Last release | Status |
 |---|---|---|---|---|
@@ -141,7 +143,7 @@ Most "awesome list" plugins are curated once and go stale silently. This one is 
 | [Day Planner](https://github.com/ivan-lednev/obsidian-day-planner) | Turn tasks from daily notes, the Tasks plugin, and calendars into time blocks on an editable timeline, with built-in time tracker. | 868k | 2026-07 | ✅ Maintained |
 | [Checklist](https://github.com/delashum/obsidian-checklist-plugin) | Consolidate checklists across all files into a single view. | 456k | 2025-01 | ⚠️ Stale |
 
-### AI
+### 🤖 AI
 
 | Plugin | Description | Downloads | Last release | Status |
 |---|---|---|---|---|
@@ -151,7 +153,7 @@ Most "awesome list" plugins are curated once and go stale silently. This one is 
 | [Text Generator](https://github.com/nhaouari/obsidian-textgenerator-plugin) | Generate text content using GPT-3 (OpenAI). | 572k | 2026-04 | ✅ Maintained |
 | [Agent Client](https://github.com/rait-09/obsidian-agent-client) | Chat with Claude Code, Codex, Gemini CLI, and more via the Agent Client Protocol — right from your vault. - This plugin has not been manually reviewed by Obsidian staff. | 245k | 2026-08 | ✅ Maintained |
 
-### Data & queries
+### 🗃️ Data & queries
 
 | Plugin | Description | Downloads | Last release | Status |
 |---|---|---|---|---|
@@ -160,7 +162,7 @@ Most "awesome list" plugins are curated once and go stale silently. This one is 
 | [Metadata Menu](https://github.com/mdelobelle/metadatamenu) | For data quality enthusiasts and Dataview users: access and manage the metadata of your notes. | 323k | 2026-02 | ✅ Maintained |
 | [Datacore](https://github.com/blacksmithgu/datacore) | An even faster reactive query engine for the data obsessed. | 320k | 2026-03 | ✅ Maintained |
 
-### Sync & backup
+### 🔄 Sync & backup
 
 | Plugin | Description | Downloads | Last release | Status |
 |---|---|---|---|---|
@@ -169,7 +171,7 @@ Most "awesome list" plugins are curated once and go stale silently. This one is 
 | [Self-hosted LiveSync](https://github.com/vrtmrz/obsidian-livesync) | Sync vaults securely to self-hosted servers or WEBRTC. | 887k | 2026-08 | ✅ Maintained |
 | [Readwise Official](https://github.com/readwiseio/obsidian-readwise) | Sync highlights from Readwise to your vault. | 241k | 2026-05 | ✅ Maintained |
 
-### Calendar & daily notes
+### 📅 Calendar & daily notes
 
 | Plugin | Description | Downloads | Last release | Status |
 |---|---|---|---|---|
@@ -178,7 +180,7 @@ Most "awesome list" plugins are curated once and go stale silently. This one is 
 | [Periodic Notes](https://github.com/liamcain/obsidian-periodic-notes) | Manage your daily, weekly, and monthly notes. | 745k | 2022-04 | ⚠️ Stale |
 | [Full Calendar](https://github.com/obsidian-community/obsidian-full-calendar) | Keep events and manage your calendar alongside all your other notes in your vault. | 455k | 2023-04 | ⚠️ Stale |
 
-### Linking
+### 🔗 Linking
 
 | Plugin | Description | Downloads | Last release | Status |
 |---|---|---|---|---|
@@ -186,39 +188,39 @@ Most "awesome list" plugins are curated once and go stale silently. This one is 
 | [Auto Link Title](https://github.com/zolrath/obsidian-auto-link-title) | Automatically fetches the titles of links from the web. | 377k | 2024-12 | ⚠️ Stale |
 | [Breadcrumbs](https://github.com/michaelpporter/breadcrumbs) | Visualise the hierarchy of your vault using a breadcrumb trail or matrix view. | 297k | 2026-08 | ✅ Maintained |
 
-### Templates
+### 📝 Templates
 
 | Plugin | Description | Downloads | Last release | Status |
 |---|---|---|---|---|
 | [Templater](https://github.com/silentvoid13/Templater) | Create and use dynamic templates. | 5.4M | 2026-08 | ✅ Maintained |
 | [Buttons](https://github.com/shabegom/buttons) | Create Buttons in your notes to run commands, open links, and insert templates. | 441k | 2025-08 | ✅ Maintained |
 
-### Import & export
+### 📤 Import & export
 
 | Plugin | Description | Downloads | Last release | Status |
 |---|---|---|---|---|
 | [Importer](https://github.com/obsidianmd/obsidian-importer) | Convert your data to Markdown files you can use in Obsidian. Works with Apple Notes, OneNote, Evernote, Notion, Google Keep, and many other formats. | 1.6M | 2026-08 | ✅ Maintained |
 | [Citations](https://github.com/hans/obsidian-citation-plugin) | Automatically search and insert citations from a Zotero library. | 233k | 2022-09 | ⚠️ Stale |
 
-### Spaced repetition
+### 🧠 Spaced repetition
 
 | Plugin | Description | Downloads | Last release | Status |
 |---|---|---|---|---|
 | [Spaced Repetition](https://github.com/st3v3nmw/obsidian-spaced-repetition) | Fight the forgetting curve by reviewing flashcards & entire notes. | 585k | 2026-06 | ✅ Maintained |
 
 
-## About this list
+## 💜 About this list
 
-Maintained by [VaultPicks](https://vaultpicks.net) — an independent, non-vendor guide to Obsidian plugins & workflows. We build things like the [Plugin Finder](https://vaultpicks.net/tools/obsidian-plugin-finder/) and write [plugin-vs-plugin comparisons](https://vaultpicks.net/comparisons/) that cite official docs and real registry data instead of vibes. This list uses the same data pipeline.
+Maintained by [VaultPicks](https://vaultpicks.net) — an independent, non-vendor guide to Obsidian plugins & workflows. We build things like the [Plugin Finder](https://vaultpicks.net/tools/obsidian-plugin-finder/) 🔎 and write [plugin-vs-plugin comparisons](https://vaultpicks.net/comparisons/) 📊 that cite official docs and real registry data instead of vibes. This list uses the same data pipeline.
 
-**Data source:** [`obsidianmd/obsidian-releases`](https://github.com/obsidianmd/obsidian-releases) (official). No plugin here was tested by us for functionality or safety — install counts and release dates are cited as reported by that registry, not verified claims about what a plugin actually does. Always review a plugin's own repo before installing.
+📌 **Data source:** [`obsidianmd/obsidian-releases`](https://github.com/obsidianmd/obsidian-releases) (official). No plugin here was tested by us for functionality or safety — install counts and release dates are cited as reported by that registry, not verified claims about what a plugin actually does. Always review a plugin's own repo before installing.
 
-**Refresh cadence:** regenerated periodically from the live registry (not continuously) — check the snapshot date at the top before relying on a specific number.
+🔁 **Refresh cadence:** regenerated periodically from the live registry (not continuously) — check the snapshot date at the top before relying on a specific number.
 
-## Contributing
+## 🙌 Contributing
 
 This list is generated, not hand-curated, so most fixes belong upstream in [`obsidianmd/obsidian-releases`](https://github.com/obsidianmd/obsidian-releases) (wrong description, missing plugin, etc.). If you spot a categorization error, a broken link, or want to suggest a change to the *methodology* (the maintained/stale threshold, the top-100 cutoff, category rules), please open an issue.
 
-## License
+## ⚖️ License
 
 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) — data is derived from Obsidian's own public registry; use this list however you like.
