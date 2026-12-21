@@ -179,6 +179,7 @@ Most "awesome list" plugins are curated once and go stale silently. This one is 
 | [Notebook Navigator](https://github.com/johansan/notebook-navigator) | A better file browser and calendar inspired by Apple Notes, Bear, Evernote and Day One. | 891k | 2026-08 | ✅ Maintained |
 | [Periodic Notes](https://github.com/liamcain/obsidian-periodic-notes) | Manage your daily, weekly, and monthly notes. | 745k | 2022-04 | ⚠️ Stale |
 | [Full Calendar](https://github.com/obsidian-community/obsidian-full-calendar) | Keep events and manage your calendar alongside all your other notes in your vault. | 455k | 2023-04 | ⚠️ Stale |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - | - | - |
 
 ### 🔗 Linking
 
